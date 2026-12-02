@@ -74,7 +74,7 @@ export function applyNav(nav){
   const titleEl=document.querySelector("title");
   const page=document.body && document.body.dataset.navPage;
   if(titleEl && page && labels[page]){
-    if(page==="meet") titleEl.textContent=labels.meet+" · 7th Grade ELAR";
+    if(page==="meet") titleEl.textContent=labels.meet+" · 8th Grade ELAR";
     else if(page==="assignments") titleEl.textContent=labels.assignments+" · Mr. Young";
     else if(page==="news") titleEl.textContent=labels.news+" · Mr. Young";
     else if(page==="coming") titleEl.textContent=labels.coming+" · Mr. Young";

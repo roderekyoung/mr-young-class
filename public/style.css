@@ -1,4 +1,8 @@
 
+/* Bernal MS colors: official site lists Black and Gold (https://www.nisd.net/bernal/about);
+   campus handbook specifies Vegas Gold and Black. The school site does not publish hex values.
+   --accent #c5b358 is standard Vegas Gold; --ink #0a0a0a is near the official logo black #201c20.
+   Logo plume gold, sampled from https://www.nisd.net/sites/default/files/images/bernal.png, is #e4d0b8 (too light for body text). */
 :root{--ink:#0a0a0a;--muted:#64748b;--line:#e2e8f0;--accent:#c5b358;--accent2:#d4c27a;--bg:#fbfaf6}
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;background:var(--bg);color:var(--ink)}
 nav{display:flex;justify-content:space-between;align-items:center;padding:22px 56px}

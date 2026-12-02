@@ -1,8 +1,8 @@
 <!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Manage · Mr. Young</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261123f"></head><body>
-<nav><a class="logo" href="index.html"><div class="mark">ELA</div>7th Grade ELA/R</a>
+<link rel="stylesheet" href="style.css?v=20261202a"></head><body>
+<nav><a class="logo" href="index.html"><div class="mark">ELA</div>Bernal · 8th Grade ELA/R</a>
 <ul><li><a href="index.html" data-nav="home">Home</a></li><li><a href="meet.html" data-nav="meet">Meet Mr. Young</a></li><li><a href="assignments.html" data-nav="assignments">Assignments</a></li><li><a href="news.html" data-nav="news">Weekly News</a></li><li><a href="calendar.html" data-nav="coming">Calendar</a></li><li><a href="resources.html" data-nav="families">Parent Resources</a></li></ul></nav>
 <main class="page">
 <div class="eyebrow">Teacher only</div>
@@ -97,7 +97,7 @@
   <button type="button" class="btn s" id="meetPhotoRemove" hidden>Remove photo</button>
 </div>
 <p class="msg" id="meetPhotoStatus"></p>
-<label>Hello / intro<textarea id="meetIntro">Hello! I'm Mr. Young, and I'm glad you're here. I teach 7th Grade English Language Arts and Reading, and this page is a little about who I am, how I teach, and what you can expect in our class.</textarea></label>
+<label>Hello / intro<textarea id="meetIntro">Hello! I'm Mr. Young, and I'm glad you're here. I teach 8th Grade English Language Arts and Reading at Bernal Middle School, and this page is a little about who I am, how I teach, and what you can expect in our class.</textarea></label>
 <label>About me<textarea id="meetAbout">I was born and raised in San Antonio, Texas, and this city will always feel like home. I care about building a classroom where students feel known, supported, and ready to grow.</textarea></label>
 <label>Education<textarea id="meetEdu">I am a graduate of The University of Texas at San Antonio with my B.A. in Education and a Concentration in English Language Arts and Social Studies. I am a member of the NISD family and completed my yearlong student teaching within the district.</textarea></label>
 <label>How I teach<textarea id="meetPhil">I start with relationships. When we have real rapport, students feel safe enough to try, ask questions, and grow as readers and writers. I also model first: I do, we do, you do. That means I show you how, we practice together, and then you try it on your own. I keep expectations clear and consistent, because every student can grow.</textarea></label>
@@ -153,9 +153,9 @@ I'm about 6'4".</textarea></label>
 </div>
 </div>
 </main>
-<footer><span>7th Grade ELA/R</span><a class="manage" href="manage.html">Manage</a></footer>
+<footer><span>Bernal Middle School · 8th Grade ELAR</span><a class="manage" href="manage.html">Manage</a></footer>
 <script type="module">
-import {app,db,TEACHER,TYPES,loadAssignments,loadNews,loadSettings,loadMeet,loadResources,loadNav,applyNav,NAV_KEYS,NAV_DEFAULTS,fmtDue,fmtPosted,fmtTime,fmtRange,eventEnd,newsDateInput,todayStr,esc,driveImgUrl,loadEvents,EVENT_TYPES,EVENT_TYPE_LABELS} from "./fb.js?v=20261123f";
+import {app,db,TEACHER,TYPES,loadAssignments,loadNews,loadSettings,loadMeet,loadResources,loadNav,applyNav,NAV_KEYS,NAV_DEFAULTS,fmtDue,fmtPosted,fmtTime,fmtRange,eventEnd,newsDateInput,todayStr,esc,driveImgUrl,loadEvents,EVENT_TYPES,EVENT_TYPE_LABELS} from "./fb.js?v=20261202a";
 import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {collection,addDoc,updateDoc,deleteDoc,doc,setDoc,serverTimestamp,deleteField,Timestamp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 const auth=getAuth(app), $=id=>document.getElementById(id);

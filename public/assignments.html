@@ -1,11 +1,11 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Assignments · Mr. Young</title>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261123f"></head><body data-nav-page="assignments">
-<nav><a class="logo" href="index.html"><div class="mark">ELA</div>7th Grade ELA/R</a>
+<link rel="stylesheet" href="style.css?v=20261202a"></head><body data-nav-page="assignments">
+<nav><a class="logo" href="index.html"><div class="mark">ELA</div>Bernal · 8th Grade ELA/R</a>
 <ul><li><a href="index.html" data-nav="home">Home</a></li><li><a href="meet.html" data-nav="meet">Meet Mr. Young</a></li><li class="on"><a href="assignments.html" data-nav="assignments">Assignments</a></li><li><a href="news.html" data-nav="news">Weekly News</a></li><li><a href="calendar.html" data-nav="coming">Calendar</a></li><li><a href="resources.html" data-nav="families">Parent Resources</a></li></ul></nav>
 <main class="page">
-<div class="eyebrow">7th Grade ELA/R</div>
+<div class="eyebrow">Bernal Middle School · 8th Grade ELAR</div>
 <h1 data-nav-heading="assignments">Assignments</h1>
 <p class="sub">What we're working on each nine weeks. Click any assignment to see the blank copy and what it's about.</p>
 <div class="qtabs" id="qtabs"></div>
@@ -14,9 +14,9 @@
 <div id="list"><div class="empty">Loading assignments…</div></div>
 <div id="modal"></div>
 </main>
-<footer><span>7th Grade ELA/R</span><a class="manage" href="manage.html">Manage</a></footer>
+<footer><span>Bernal Middle School · 8th Grade ELAR</span><a class="manage" href="manage.html">Manage</a></footer>
 <script type="module">
-import {loadAssignments,loadSettings,loadNav,applyNav,rowHTML,detailHTML,TYPES,QUARTERS,esc} from "./fb.js?v=20261123f";
+import {loadAssignments,loadSettings,loadNav,applyNav,rowHTML,detailHTML,TYPES,QUARTERS,esc} from "./fb.js?v=20261202a";
 let all=[], set={}, q=1, filter="All";
 try{ [all,set,nav]=await Promise.all([loadAssignments(),loadSettings(),loadNav()]); applyNav(nav); }catch(e){ console.warn(e); }
 q=Number(new URLSearchParams(location.search).get("q"))||Number(set.currentQuarter)||1;
